@@ -1,0 +1,8 @@
+{
+  "name": "Ostuni Explorer",
+  "description": "Discover the 'White City' of Puglia. Scan landmarks to uncover their history through AI-powered search and narration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
